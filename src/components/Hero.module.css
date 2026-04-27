@@ -1,0 +1,93 @@
+.hero {
+  position: relative;
+  background: var(--ink);
+  overflow: hidden;
+  padding: 5rem 0 4rem;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.bgLine {
+  position: absolute;
+  width: 1px;
+  height: 100%;
+  background: rgba(196,154,46,0.15);
+}
+
+.bgLine:nth-child(1) { left: 25%; }
+.bgLine:nth-child(2) { left: 50%; }
+.bgLine:nth-child(3) { left: 75%; }
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  color: var(--cream);
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+.heading em {
+  color: var(--gold-light);
+  font-style: italic;
+}
+
+.sub {
+  color: rgba(245,240,232,0.6);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 500px;
+  margin-bottom: 2rem;
+}
+
+.trending {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.trendingLabel {
+  font-size: 0.75rem;
+  color: rgba(245,240,232,0.45);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-right: 0.25rem;
+}
+
+.trendingTag {
+  background: rgba(196,154,46,0.15);
+  border: 1px solid rgba(196,154,46,0.35);
+  color: var(--gold-light);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.trendingTag:hover {
+  background: rgba(196,154,46,0.3);
+  border-color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 3rem 0 2.5rem; }
+  .heading { font-size: 2rem; }
+}
